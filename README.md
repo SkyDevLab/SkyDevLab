@@ -4,8 +4,12 @@
 
 <div align="center">
   <a href="https://github.com/SkyDevLab">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&width=650&height=50&lines=Microsoft+Most+Valuable+Professional+(MVP);Core+.NET+%26+Microsoft+Contributor+(121%2B+Merged+PRs);Autonomous+QA+Agent+%26+DevTools+Architect;Author+of+DotNet.AutoNormalize+%26+WhyUI;Systems+Engineer+%7C+C%23+%7C+ASP.NET+Core+%7C+Roslyn" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&width=650&height=50&lines=Microsoft+Most+Valuable+Professional+(MVP);.NET+Developer+%7C+ASP.NET+Core+%7C+Open+Source+Contributor;Building+developer+tools+%26+NuGet+packages;Core+.NET+%26+Microsoft+Contributor+(121%2B+Merged+PRs);Systems+Engineer+%7C+C%23+%7C+ASP.NET+Core+%7C+Roslyn" alt="Typing SVG" />
   </a>
+</div>
+
+<div align="center">
+  <p><b>.NET Developer | ASP.NET Core | Open Source Contributor | Building developer tools &amp; NuGet packages 🚀</b></p>
 </div>
 
 <div align="center">
@@ -33,7 +37,8 @@
     "https://www.linkedin.com/in/surya-pratap-singh-1a75b4222/",
     "https://github.com/SkyDevLab"
   ],
-  "jobTitle": "Microsoft MVP · Systems Software Engineer & Core Open-Source Contributor",
+  "jobTitle": "Microsoft MVP · .NET Developer & Open Source Contributor",
+  "description": ".NET Developer | ASP.NET Core | Open Source Contributor | Building developer tools & NuGet packages",
   "award": "Microsoft Most Valuable Professional (MVP)",
   "knowsAbout": [
     ".NET", "C#", "ASP.NET Core", "Entity Framework Core", "Roslyn", 
