@@ -9,7 +9,7 @@
 </div>
 
 <div align="center">
-  <p><b>.NET Developer | ASP.NET Core | Open Source Contributor | Building developer tools &amp; NuGet packages 🚀</b></p>
+  <p><b>Microsoft MVP | .NET Developer | ASP.NET Core | Open Source Contributor | Building developer tools &amp; NuGet packages 🚀</b></p>
 </div>
 
 <div align="center">
@@ -38,7 +38,7 @@
     "https://github.com/SkyDevLab"
   ],
   "jobTitle": "Microsoft MVP · .NET Developer & Open Source Contributor",
-  "description": ".NET Developer | ASP.NET Core | Open Source Contributor | Building developer tools & NuGet packages",
+  "description": "Microsoft MVP | .NET Developer | ASP.NET Core | Open Source Contributor | Building developer tools & NuGet packages",
   "award": "Microsoft Most Valuable Professional (MVP)",
   "knowsAbout": [
     ".NET", "C#", "ASP.NET Core", "Entity Framework Core", "Roslyn", 
