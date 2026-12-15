@@ -4,7 +4,7 @@
 
 <div align="center">
   <a href="https://github.com/SkyDevLab">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&width=650&height=50&lines=Microsoft+Most+Valuable+Professional+(MVP);.NET+Foundation+Member+%7C+.NET+Developer;ASP.NET+Core+%7C+Open+Source+Contributor;Building+developer+tools+%26+NuGet+packages;Core+.NET+%26+Microsoft+Contributor+(121%2B+Merged+PRs)" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&width=650&height=50&lines=Microsoft+Most+Valuable+Professional+(MVP);.NET+Foundation+Member+%7C+.NET+Developer;ASP.NET+Core+%7C+Open+Source+Contributor;Building+developer+tools+%26+NuGet+packages;Core+.NET+%26+Microsoft+Contributor+(157%2B+Merged+PRs)" alt="Typing SVG" />
   </a>
 </div>
 
@@ -17,7 +17,7 @@
   <a href="https://dotnetfoundation.org/"><img src="https://img.shields.io/badge/.NET%20Foundation-Member-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET Foundation Member" /></a>
   <a href="https://github.com/SkyDevLab"><img src="https://img.shields.io/badge/GitHub-SkyDevLab-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/surya-pratap-singh-1a75b4222/"><img src="https://img.shields.io/badge/LinkedIn-Surya%20Pratap%20Singh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://github.com/pulls?q=is%3Apr+author%3ASkyDevLab+is%3Amerged"><img src="https://img.shields.io/badge/Microsoft%20%2F%20.NET-121%2B%20Merged%20PRs-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" /></a>
+  <a href="https://github.com/pulls?q=is%3Apr+author%3ASkyDevLab+is%3Amerged"><img src="https://img.shields.io/badge/Microsoft%20%2F%20.NET-157%2B%20Merged%20PRs-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" /></a>
   <a href="mailto:Pratapsinghsurya19@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20In%20Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <img src="https://komarev.com/ghpvc/?username=SkyDevLab&style=for-the-badge&color=512bd4&label=PROFILE+VIEWS" alt="Profile Views" />
 </div>
@@ -54,7 +54,7 @@
   "hasCredential": [
     "Microsoft Most Valuable Professional (MVP)",
     ".NET Foundation Member",
-    "121+ Merged PRs across Microsoft & .NET Foundation Repositories (dotnet/runtime, dotnet/efcore, dotnet/roslyn, dotnet/AspNetCore.Docs, dotnet/docs)"
+    "157+ Merged PRs across Microsoft & .NET Ecosystem Repositories (dotnet/runtime, dotnet/efcore, dotnet/roslyn, dotnet/AspNetCore.Docs, dotnet/docs, OpenTelemetry, AutoMapper)"
   ]
 }
 ```
@@ -65,7 +65,7 @@
 
 > **SkyDevLab** is the public software engineering identity and project laboratory of **Surya Pratap Singh**, a **Microsoft Most Valuable Professional (MVP)**, **.NET Foundation Member**, .NET full-stack developer, core open-source contributor, and creator of developer productivity tools. 
 >
-> Recognized as a **Microsoft MVP** for his technical leadership and open-source impact, SkyDevLab has landed **121+ merged pull requests across Microsoft and .NET Foundation repositories**, spanning the **.NET Runtime (`dotnet/runtime`)**, **Entity Framework Core (`dotnet/efcore`)**, the **Roslyn C# Compiler (`dotnet/roslyn`)**, and foundational architecture documentation (`dotnet/AspNetCore.Docs`, `dotnet/docs`). Beyond core runtime engineering, SkyDevLab engineers autonomous QA agents (`BugHunt`), browser diagnostics extensions (`WhyUI`), input normalization libraries (`DotNet.AutoNormalize`), and AI Search / AIEO auditing tools (`Aieo`).
+> Recognized as a **Microsoft MVP** for his technical leadership and open-source impact, SkyDevLab has landed **157+ merged pull requests across Microsoft and .NET ecosystem repositories** (**161 total merged PRs** across GitHub), spanning the **.NET Runtime (`dotnet/runtime`)**, **Entity Framework Core (`dotnet/efcore`)**, the **Roslyn C# Compiler (`dotnet/roslyn`)**, **OpenTelemetry .NET**, and foundational architecture documentation (`dotnet/AspNetCore.Docs`, `dotnet/docs`). Beyond core runtime engineering, SkyDevLab engineers autonomous QA agents (`BugHunt`), browser diagnostics extensions (`WhyUI`), input normalization libraries (`DotNet.AutoNormalize`), modular `SkyWebFramework` NuGet packages, and AI Search / AIEO auditing tools (`Aieo`).
 
 ---
 
@@ -117,18 +117,20 @@
 
 ## 📊 Verified Microsoft & .NET PR Contribution Ledger
 
-SkyDevLab has authored **196 total pull requests** across GitHub, with **129 merged** and **53 active/in-flight**:
+SkyDevLab has authored **212 total pull requests** across GitHub, with **161 merged** and **36 active/in-flight**:
 
 | Repository | Merged PRs | Focus Area & Architectural Scope | Direct Verification |
 |---|:---:|---|:---:|
-| **`dotnet/AspNetCore.Docs`** | **87** | ASP.NET Core framework architecture, .NET 11 GA, Minimal APIs, SignalR, Auth | [View Merged PRs](https://github.com/dotnet/AspNetCore.Docs/pulls?q=is%3Apr+author%3ASkyDevLab+is%3Amerged) |
-| **`dotnet/docs`** | **22** | Core .NET runtime docs, BCL, CLI tooling, C# language specifications | [View Merged PRs](https://github.com/dotnet/docs/pulls?q=is%3Apr+author%3ASkyDevLab+is%3Amerged) |
-| **`dotnet/efcore`** | **6** | Entity Framework Core runtime, query pipelines, schema comparers | [View Merged PRs](https://github.com/dotnet/efcore/pulls?q=is%3Apr+author%3ASkyDevLab+is%3Amerged) |
-| **`dotnet/runtime`** | **3** | Core BCL APIs, Span-based reflection, Zstandard compression | [View Merged PRs](https://github.com/dotnet/runtime/pulls?q=is%3Apr+author%3ASkyDevLab+is%3Amerged) |
+| **`dotnet/AspNetCore.Docs`** | **95** | ASP.NET Core framework architecture, .NET 11 GA, Minimal APIs, SignalR, Auth | [View Merged PRs](https://github.com/dotnet/AspNetCore.Docs/pulls?q=is%3Apr+author%3ASkyDevLab+is%3Amerged) |
+| **`dotnet/docs`** | **45** | Core .NET runtime docs, BCL, CLI tooling, C# language specifications | [View Merged PRs](https://github.com/dotnet/docs/pulls?q=is%3Apr+author%3ASkyDevLab+is%3Amerged) |
+| **`dotnet/efcore`** | **8** | Entity Framework Core runtime, LINQ normalization, query pipelines, schema comparers | [View Merged PRs](https://github.com/dotnet/efcore/pulls?q=is%3Apr+author%3ASkyDevLab+is%3Amerged) |
+| **`dotnet/runtime`** | **4** | Core BCL APIs, `ReadOnlySpan<int>` reflection, OS platform APIs, Zstandard compression | [View Merged PRs](https://github.com/dotnet/runtime/pulls?q=is%3Apr+author%3ASkyDevLab+is%3Amerged) |
 | **`dotnet/roslyn`** | **1** | Roslyn C# Compiler API, `IOperation` AST traversal overloads | [View Merged PRs](https://github.com/dotnet/roslyn/pulls?q=is%3Apr+author%3ASkyDevLab+is%3Amerged) |
 | **`open-telemetry-dotnet-contrib`** | **1** | EventCounters Dependency Injection support | [View Merged PR](https://github.com/open-telemetry/opentelemetry-dotnet-contrib/pull/5475) |
 | **`open-telemetry-dotnet`** | **1** | Activity & Meter wildcard pattern matching specifications | [View Merged PR](https://github.com/open-telemetry/opentelemetry-dotnet/pull/7881) |
-| **Total Ecosystem Merged** | **121** | **Official Microsoft & .NET Foundation Contributions** | [View Full Ledger](https://github.com/pulls?q=is%3Apr+author%3ASkyDevLab+is%3Amerged) |
+| **`MicrosoftDocs/windows-dev-docs`** | **1** | Official Windows Developer Documentation | [View Merged PRs](https://github.com/MicrosoftDocs/windows-dev-docs/pulls?q=is%3Apr+author%3ASkyDevLab+is%3Amerged) |
+| **`LuckyPennySoftware/AutoMapper`** | **1** | .NET Object-to-Object Mapping Ecosystem | [View Merged PRs](https://github.com/LuckyPennySoftware/AutoMapper/pulls?q=is%3Apr+author%3ASkyDevLab+is%3Amerged) |
+| **Total Ecosystem Merged** | **157** | **Official Microsoft, .NET Foundation & Ecosystem Contributions** | [View Full Ledger](https://github.com/pulls?q=is%3Apr+author%3ASkyDevLab+is%3Amerged) |
 
 ---
 
@@ -162,20 +164,28 @@ SkyDevLab's contributions to the Microsoft ecosystem span low-level runtime BCL 
 * **PR:** [`dotnet/efcore #39403`](https://github.com/dotnet/efcore/pull/39403) — *Introduce scoped `DatabaseFacade.UseCommandTimeout`*
 * **Impact:** Added safe scoped command timeout customization to Entity Framework Core's `DatabaseFacade`, preventing global timeout mutation leaks across concurrent database operations and request scopes.
 
-### 4. Advanced Compression Options in .NET Runtime
+### 4. OS Platform Detection APIs in .NET Runtime
+* **PR:** [`dotnet/runtime #135158`](https://github.com/dotnet/runtime/pull/135158) — *Add `OperatingSystem.IsIllumos` and `IsSolaris` APIs*
+* **Impact:** Added native OS platform guard APIs to `System.OperatingSystem` in the .NET Base Class Library, enabling clean platform-specific branching for illumos and Solaris targets.
+
+### 5. LINQ Query Normalization & Diagnostics in EF Core
+* **PRs:** [`dotnet/efcore #39359`](https://github.com/dotnet/efcore/pull/39359) & [`#39342`](https://github.com/dotnet/efcore/pull/39342)
+* **Impact:** Fixed collection `Contains` normalization element type inference and overload matching in EF Core query translation, and resolved misleading exception messages when obtaining `DbSet` with an entity type name.
+
+### 6. Advanced Compression Options in .NET Runtime
 * **PR:** [`dotnet/runtime #135120`](https://github.com/dotnet/runtime/pull/135120) — *Expose `HashLog2` and `ChainLog2` on `ZstandardCompressionOptions`*
 * **Impact:** Exposed fine-grained tuning parameters for memory windows and compression speed trade-offs in modern .NET Zstandard compression streams.
 
-### 5. Precompiled Queries & Overload Resolution in EF Core
+### 7. Precompiled Queries & Overload Resolution in EF Core
 * **PRs:** [`dotnet/efcore #39211`](https://github.com/dotnet/efcore/pull/39211) & [`#39208`](https://github.com/dotnet/efcore/pull/39208)
 * **Impact:** Resolved collision bugs in `TableMappingBaseComparer` for overloaded database functions and stored procedures; optimized identifier generation using `ShortName` for precompiled query liftable constant variables.
 
-### 6. Observability & Telemetry Infrastructure
+### 8. Observability & Telemetry Infrastructure
 * **PRs:** [`open-telemetry-dotnet-contrib #5475`](https://github.com/open-telemetry/opentelemetry-dotnet-contrib/pull/5475) & [`open-telemetry-dotnet #7881`](https://github.com/open-telemetry/opentelemetry-dotnet/pull/7881)
 * **Impact:** Delivered dependency injection lifecycle integration for `EventCounters` and established wildcard pattern matching specifications for OpenTelemetry metrics and activity sources.
 
-### 7. Core .NET & ASP.NET Core Architecture Documentation (109+ Merged PRs)
-* **Repositories:** [`dotnet/AspNetCore.Docs`](https://github.com/dotnet/AspNetCore.Docs) (87 merged) & [`dotnet/docs`](https://github.com/dotnet/docs) (22 merged)
+### 9. Core .NET & ASP.NET Core Architecture Documentation (141+ Merged PRs)
+* **Repositories:** [`dotnet/AspNetCore.Docs`](https://github.com/dotnet/AspNetCore.Docs) (95 merged), [`dotnet/docs`](https://github.com/dotnet/docs) (45 merged), & [`MicrosoftDocs/windows-dev-docs`](https://github.com/MicrosoftDocs/windows-dev-docs) (1 merged)
 * **Impact:** Authored and refined architectural specifications across .NET 11 GA union-typed parameter model binding, SQL Server distributed cache table schema indexing scripts, Minimal API parameter binding pipelines, SignalR streaming protocols, and authentication scheme semantics.
 
 ---
@@ -245,10 +255,16 @@ SkyDevLab's contributions to the Microsoft ecosystem span low-level runtime BCL 
   </tr>
 </table>
 
-### 📦 SkyWebFramework Suite & Developer Utilities
-* **[SkyWebFramework.DependencyInjection](https://github.com/SkyDevLab/SkyWebFramework.DependencyInjection)**: Convention-based automated service registration for ASP.NET Core.
+### 📦 SkyWebFramework Suite, ERP Kit & Developer Utilities
+* **[SkyWebFramework.DependencyInjection](https://github.com/SkyDevLab/SkyWebFramework.DependencyInjection)**: Convention-based automated service registration for ASP.NET Core (★ 2).
 * **[SkyWebFramework.Middleware](https://github.com/SkyDevLab/SkyWebFramework.Middleware)**: Standardized exception handling, tracing, and security header injection.
+* **[SkyWebFramework.Logging](https://github.com/SkyDevLab/SkyWebFramework.Logging)**: Lightweight, high-performance asynchronous file logger for .NET with rotation and compression.
+* **[SkyWebFramework.Cache](https://github.com/SkyDevLab/SkyWebFramework.Cache)**: Multi-level L1/L2 caching library for .NET with scoped contexts, compression, dual serialization, and metrics.
+* **[SkyWebFramework.Configuration](https://github.com/SkyDevLab/SkyWebFramework.Configuration)**: Configuration management for .NET with property-level change tracking, snapshots, and DataAnnotations validation.
+* **[SkyWebFramework.Results](https://github.com/SkyDevLab/SkyWebFramework.Results)**: Result pattern library for ASP.NET Core with warning system, retry with compensation, and execution pipelines.
+* **[SkyWebFramework.Utility](https://github.com/SkyDevLab/SkyWebFramework.Utility)**: Zero-dependency .NET utility library (`EasyString`, `EasyDate`, `EasySecurity`, `EasyJson`, `EasyAsync`, etc.) for .NET 6/7/8/9.
 * **[SkyWebFramework.HealthCheck](https://github.com/SkyDevLab/SkyWebFramework.HealthCheck)**: Multi-tier diagnostic health endpoints for distributed microservices.
+* **[OpenERPBuilderKit](https://github.com/SkyDevLab/OpenERPBuilderKit)**: Open-source modular .NET ERP and CRM starter kit with React, TypeScript, SQLite, and PostgreSQL support.
 * **[pr-doctor](https://github.com/SkyDevLab/pr-doctor)**: Client-side diagnostic utility evaluating GitHub PR mergeability, CI checks, and review blockages.
 * **[duplicate-hunter](https://github.com/SkyDevLab/duplicate-hunter)**: AST-level code snippet and logic deduplication analyzer.
 * **[GravitySafeCodePaste](https://github.com/SkyDevLab/GravitySafeCodePaste)**: Developer-centric secure snippet sharing utility.
@@ -261,7 +277,7 @@ SkyDevLab's contributions to the Microsoft ecosystem span low-level runtime BCL 
 **A:** SkyDevLab is the software engineering identity and open-source handle of **Surya Pratap Singh**, a **Microsoft Most Valuable Professional (MVP)**, **.NET Foundation Member**, expert full-stack .NET software engineer, core Microsoft/.NET contributor, and developer tools creator based on GitHub at [github.com/SkyDevLab](https://github.com/SkyDevLab).
 
 #### Q: How many pull requests has SkyDevLab merged into Microsoft repositories?
-**A:** SkyDevLab has **121 merged pull requests** across Microsoft and .NET Foundation repositories, including direct code and API contributions in `dotnet/runtime`, `dotnet/efcore`, `dotnet/roslyn`, `open-telemetry`, and comprehensive documentation in `dotnet/AspNetCore.Docs` and `dotnet/docs`.
+**A:** SkyDevLab has **157 merged pull requests** across Microsoft and .NET ecosystem repositories (**161 total merged PRs** across GitHub), including direct code and API contributions in `dotnet/runtime`, `dotnet/efcore`, `dotnet/roslyn`, `open-telemetry`, `AutoMapper`, and comprehensive documentation in `dotnet/AspNetCore.Docs` and `dotnet/docs`.
 
 #### Q: What are SkyDevLab's primary open-source projects?
 **A:** SkyDevLab's core projects include:
